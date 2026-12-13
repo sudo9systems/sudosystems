@@ -1,7 +1,7 @@
 // ==================== 1. CONFIG & OPTIONAL SUPABASE SETUP ====================
     const SUPABASE_CONFIG = {
-      url: 'https://YOUR_PROJECT_ID.supabase.co',
-      anonKey: 'YOUR_SUPABASE_ANON_KEY'
+      url: 'https://jebkvsjyigxflbzjcznb.supabase.co',
+      anonKey: 'sb_publishable_fktik-lmBxg8ErEX0lE3WQ_THm3G_Os'
     };
 
     const isSupabaseConfigured =
